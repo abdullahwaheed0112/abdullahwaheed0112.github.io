@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UniSpace room booking | Abdullah Waheed</title>
+<meta name="description" content="A course app hardened with enforced roles, an audit trail and 94 tests.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/projects/unispace.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="UniSpace room booking | Abdullah Waheed">
+<meta property="og:description" content="A course app hardened with enforced roles, an audit trail and 94 tests.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/projects/unispace.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../demos.html">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../projects.html">&larr; All projects</a></p>
+<p class="eyebrow">Group project of three, extended on my own</p><h1>UniSpace room booking</h1><p class="lead">A course app hardened with enforced roles, an audit trail and 94 tests.</p>
+<div class="actions"><a class="btn" href="https://github.com/abdullahwaheed0112/UniSpace">Code and full write-up on GitHub</a></div>
+<div class="psr"><div><h3>Problem</h3><p>Bookings run on messages and slots get double-booked. The first version also let anyone act as admin.</p></div><div><h3>What was done</h3><p>Server-enforced roles, hashed passwords, signed tokens, an approval workflow, database booking rules and a redesigned interface.</p></div><div><h3>Result</h3><p>94 automated tests, and MySQL itself guarantees at most one approved booking per slot.</p></div></div><h2>Details</h2><ul><li>In the original submission I worked from the Flask backend to the frontend</li><li>All work after the submission is mine</li><li>Security fixes include plain-text passwords, open admin endpoints and stored XSS</li></ul><p><strong>Tools:</strong> Flask, MySQL, pytest, JavaScript</p>
+<p class="note"><strong>Limitations.</strong> Not deployed; no rate limiting or password reset yet.</p><figure><img src="../assets/img/unispace.png" alt="UniSpace room booking" loading="lazy"><figcaption>UniSpace room booking</figcaption></figure><figure><img src="../assets/img/unispace-admin.png" alt="The administrator&#x27;s request queue" loading="lazy"><figcaption>The administrator&#x27;s request queue</figcaption></figure>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

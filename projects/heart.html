@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heart disease prediction | Abdullah Waheed</title>
+<meta name="description" content="70% of a popular dataset was duplicate rows. Here is the honest score.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/projects/heart.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Heart disease prediction | Abdullah Waheed">
+<meta property="og:description" content="70% of a popular dataset was duplicate rows. Here is the honest score.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/projects/heart.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../demos.html">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../projects.html">&larr; All projects</a></p>
+<p class="eyebrow">Personal project</p><h1>Heart disease prediction</h1><p class="lead">70% of a popular dataset was duplicate rows. Here is the honest score.</p>
+<div class="actions"><a class="btn primary" href="../demos/heart.html">Try the decision threshold</a><a class="btn" href="https://github.com/abdullahwaheed0112/heart-disease-prediction">Code and full write-up on GitHub</a></div>
+<div class="psr"><div><h3>Problem</h3><p>A widely used copy of the data repeats 723 of its 1,025 rows, so the same patient lands in training and test data and scores look near perfect.</p></div><div><h3>What was done</h3><p>Removed duplicates, verified reversed labels against the raw UCI file, then compared three models with cross-validation, a baseline and confidence intervals.</p></div><div><h3>Result</h3><p>Logistic regression: 0.91 ROC AUC and 83.6% accuracy on 61 held-out patients (95% CI about 74 to 92%).</p></div></div><h2>Details</h2><ul><li>302 unique patients after cleaning</li><li>The three models cannot be statistically separated on data this small</li><li>Lowering the threshold from 0.5 to 0.3 cuts missed patients from 6 to 2 and doubles false alarms from 4 to 8</li></ul><p><strong>Tools:</strong> Python, scikit-learn, XGBoost, pandas</p>
+<p class="note"><strong>Limitations.</strong> One clinic, a small test set and no external validation. A learning project, not a diagnostic tool.</p><figure><img src="../assets/img/heart.png" alt="Heart disease prediction" loading="lazy"><figcaption>Heart disease prediction</figcaption></figure><figure><img src="../assets/img/heart-confusion.png" alt="Confusion matrices on the 61 test patients" loading="lazy"><figcaption>Confusion matrices on the 61 test patients</figcaption></figure>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

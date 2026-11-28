@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SmartDustbin | Abdullah Waheed</title>
+<meta name="description" content="A simulator showed the robot reacting to itself, and one change fixes it.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/projects/dustbin.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SmartDustbin | Abdullah Waheed">
+<meta property="og:description" content="A simulator showed the robot reacting to itself, and one change fixes it.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/projects/dustbin.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../demos.html">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../projects.html">&larr; All projects</a></p>
+<p class="eyebrow">Team project: hardware, then later testing</p><h1>SmartDustbin</h1><p class="lead">A simulator showed the robot reacting to itself, and one change fixes it.</p>
+<div class="actions"><a class="btn primary" href="../demos/dustbin.html">Throw trash in the simulator</a><a class="btn" href="https://github.com/abdullahwaheed0112/SmartDustbin">Code and full write-up on GitHub</a></div>
+<div class="psr"><div><h3>Problem</h3><p>A camera-guided bin could only be tried with the physical robot, so nobody could measure when its detection fails.</p></div><div><h3>What was done</h3><p>Split the script into tested modules and added a software camera, a modelled robot and a 1,200-scene synthetic evaluation.</p></div><div><h3>Result</h3><p>Average correct decisions rose from 77.0% to 85.5% once the robot&#x27;s own body was ignored.</p></div></div><h2>Details</h2><ul><li>I built and tested the physical robot (ESP32, L298N, DC motors)</li><li>A teammate wrote the original control script</li><li>89 automated tests added later</li></ul><p><strong>Tools:</strong> Python, OpenCV, ESP32, pytest</p>
+<p class="note"><strong>Limitations.</strong> The new numbers come from synthetic images and were not run on the hardware.</p><figure><img src="../assets/img/dustbin.gif" alt="SmartDustbin" loading="lazy"><figcaption>SmartDustbin</figcaption></figure><figure><img src="../assets/img/dustbin-conditions.png" alt="One example of each evaluation condition" loading="lazy"><figcaption>One example of each evaluation condition</figcaption></figure>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo: decision threshold | Abdullah Waheed</title>
+<meta name="description" content="Explore the trade-off between missed cases and false alarms.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/demos/heart.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Demo: decision threshold | Abdullah Waheed">
+<meta property="og:description" content="Explore the trade-off between missed cases and false alarms.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/demos/heart.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../demos.html" aria-current="page">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../demos.html">&larr; Demos</a></p>
+<h1>Where should the threshold go?</h1><p class="note"><strong>Not medical advice.</strong> A learning exercise on 61 held-out patients from one clinic. It cannot assess anyone's health.</p>
+<div class="panel"><div class="controls"><label>Model <select id="model"></select></label><label>Threshold <input type="range" id="threshold" min="0.05" max="0.95" step="0.01" value="0.5"> <output id="threshold-value"></output></label></div>
+<div class="matrix"><div></div><div class="h">Flagged</div><div class="h">Not flagged</div>
+<div class="h">Has disease</div><div class="c ok"><b id="tp"></b>caught</div><div class="c no"><b id="fn"></b>missed</div>
+<div class="h">No disease</div><div class="c no"><b id="fp"></b>false alarms</div><div class="c ok"><b id="tn"></b>correctly cleared</div></div>
+<div class="metrics"><div><b id="sens"></b><span>Sensitivity</span></div><div><b id="spec"></b><span>Specificity</span></div><div><b id="prec"></b><span>Precision</span></div><div><b id="acc"></b><span>Accuracy</span></div></div>
+<p id="summary" aria-live="polite"></p><svg id="strip" class="chart" role="img" aria-label="Predicted probability for each test patient; hollow circles are wrong at the chosen threshold"></svg>
+<p>Each dot is a patient. Hollow dots are wrong at the chosen threshold.</p></div>
+<p><a href="../projects/heart.html">About this project</a></p>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script><script src="../assets/data/heart.js"></script><script src="../assets/demo-heart.js"></script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parallel CSV parser | Abdullah Waheed</title>
+<meta name="description" content="A pipe-read bug silently dropped half the input. Found and fixed.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/projects/csv.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Parallel CSV parser | Abdullah Waheed">
+<meta property="og:description" content="A pipe-read bug silently dropped half the input. Found and fixed.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/projects/csv.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../demos.html">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../projects.html">&larr; All projects</a></p>
+<p class="eyebrow">Group project: ingester and reporter</p><h1>Parallel CSV parser</h1><p class="lead">A pipe-read bug silently dropped half the input. Found and fixed.</p>
+<div class="actions"><a class="btn" href="https://github.com/abdullahwaheed0112/Parallel-CSV-parser-in-C">Code and full write-up on GitHub</a></div>
+<div class="psr"><div><h3>Problem</h3><p>Aggregate sensor readings with cooperating processes. On a million rows the pipeline lost data and invented devices.</p></div><div><h3>What was done</h3><p>Four processes over a FIFO, shared memory, semaphores and signals. The fix reads each message completely.</p></div><div><h3>Result</h3><p>486,478 of 1,000,000 records processed before the fix; all of them afterwards, matching an independent check.</p></div></div><h2>Details</h2><ul><li>I wrote the ingester and the reporter</li><li>The later fix is in a teammate&#x27;s processor component</li><li>About 0.3 to 0.6 s for 24 MB on WSL2; more threads did not make it faster</li></ul><p><strong>Tools:</strong> C, C++, POSIX IPC, pthreads</p>
+<p class="note"><strong>Limitations.</strong> No unit tests; one input pattern; Linux only.</p><figure><img src="../assets/img/csv.png" alt="Parallel CSV parser" loading="lazy"><figcaption>Parallel CSV parser</figcaption></figure><figure><img src="../assets/img/csv-architecture.png" alt="Pipeline architecture" loading="lazy"><figcaption>Pipeline architecture</figcaption></figure>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

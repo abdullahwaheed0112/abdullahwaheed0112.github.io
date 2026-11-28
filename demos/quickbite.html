@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Demo: promo ratings | Abdullah Waheed</title>
+<meta name="description" content="An interactive view of Simpson&#x27;s paradox in delivery ratings.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/demos/quickbite.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Demo: promo ratings | Abdullah Waheed">
+<meta property="og:description" content="An interactive view of Simpson&#x27;s paradox in delivery ratings.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/demos/quickbite.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html">Projects</a><a href="../demos.html" aria-current="page">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../demos.html">&larr; Demos</a></p>
+<h1>Do discounts make customers happier?</h1><p class="lead">Average star rating of delivered orders, with and without a promo. Case-study data from a course assignment.</p>
+<div class="panel"><div class="filters" role="group" aria-label="View"><button type="button" class="chip" data-view="national">1. National</button><button type="button" class="chip" data-view="city">2. Split by city</button><button type="button" class="chip" data-view="mix">3. Why it flips</button></div>
+<div class="legend"><span><i style="background:var(--s3)"></i>No promo</span><span><i style="background:var(--s2)"></i>Promo</span></div>
+<svg id="promo-chart" class="chart" role="img" aria-label="Dot plot of mean rating with and without promo; the table below has the same numbers"></svg>
+<p id="promo-say" aria-live="polite"></p></div>
+<h2>The numbers</h2><div class="scroll"><table id="promo-table"></table></div>
+<h2>Was the app release a success?</h2><p>Share of orders cancelled each week, by app build. Tick builds on and off.</p>
+<div class="panel"><div id="release-boxes" class="controls"></div><svg id="release-chart" class="chart" role="img" aria-label="Weekly cancellation rate by app build; Android 5.0.0 rises well above the others"></svg></div>
+<p><a href="../projects/quickbite.html">About this project</a></p>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script><script src="../assets/data/quickbite.js"></script><script src="../assets/demo-quickbite.js"></script>
+</body>
+</html>

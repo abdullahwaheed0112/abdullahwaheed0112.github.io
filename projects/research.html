@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where do AI agents go wrong? | Abdullah Waheed</title>
+<meta name="description" content="Two blind labellers agreed only weakly on which step failed first.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/projects/research.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Where do AI agents go wrong? | Abdullah Waheed">
+<meta property="og:description" content="Two blind labellers agreed only weakly on which step failed first.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/projects/research.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../demos.html">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../projects.html">&larr; All projects</a></p>
+<p class="eyebrow">Co-authored research</p><h1>Where do AI agents go wrong?</h1><p class="lead">Two blind labellers agreed only weakly on which step failed first.</p>
+<div class="actions"><a class="btn" href="https://github.com/abdullahwaheed0112/hallucination-attribution-study">Code and full write-up on GitHub</a></div>
+<div class="psr"><div><h3>Problem</h3><p>Finding the first wrong step of a multi-agent AI run means reading long logs, and nobody has measured whether a visual view helps.</p></div><div><h3>What was done</h3><p>An offline study app with two equal-information views, a balanced item set from a public benchmark, shortcut checks and a blind label check.</p></div><div><h3>Result</h3><p>Cohen&#x27;s kappa 0.261 on 32 items. An &#x27;always step 3&#x27; shortcut scored 56.1% on the raw pool; balancing cut it to 20.8%.</p></div></div><h2>Details</h2><ul><li>82 eligible traces, 34 selected with recorded seeds</li><li>View equivalence checked by 6,439 automated comparisons</li><li>I did most of the work; Chaudhary Abdul Moiz is co-author and second screener</li></ul><p><strong>Tools:</strong> Python, JavaScript, statsmodels, LaTeX</p>
+<p class="note"><strong>Limitations.</strong> No participants have been recruited, so there is no result about which view helps. The study app is not published here.</p><figure><img src="../assets/img/research.png" alt="Where do AI agents go wrong?" loading="lazy"><figcaption>Where do AI agents go wrong?</figcaption></figure><figure><img src="../assets/img/research-balance.png" alt="Balance of the selected item set" loading="lazy"><figcaption>Balance of the selected item set</figcaption></figure>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

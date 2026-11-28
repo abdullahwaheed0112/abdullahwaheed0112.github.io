@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VectorView | Abdullah Waheed</title>
+<meta name="description" content="98.8% nearest-neighbour accuracy with no trained classifier.">
+<link rel="canonical" href="https://abdullahwaheed0112.github.io/projects/vectorview.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="VectorView | Abdullah Waheed">
+<meta property="og:description" content="98.8% nearest-neighbour accuracy with no trained classifier.">
+<meta property="og:url" content="https://abdullahwaheed0112.github.io/projects/vectorview.html">
+<meta property="og:image" content="https://abdullahwaheed0112.github.io/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/style.css">
+<script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="../index.html">Abdullah Waheed</a>
+<nav aria-label="Main"><a href="../index.html">Home</a><a href="../projects.html" aria-current="page">Projects</a><a href="../demos.html">Demos</a><a href="../about.html">About</a><a href="../about.html#contact">Contact</a><button type="button" class="theme">Dark mode</button></nav></div></header>
+<main id="main" class="wrap">
+<p><a href="../projects.html">&larr; All projects</a></p>
+<p class="eyebrow">Lab project, extended</p><h1>VectorView</h1><p class="lead">98.8% nearest-neighbour accuracy with no trained classifier.</p>
+<div class="actions"><a class="btn" href="https://github.com/abdullahwaheed0112/VectorView">Code and full write-up on GitHub</a></div>
+<div class="psr"><div><h3>Problem</h3><p>Keyword search cannot find images that merely look alike, and labelling every new image by hand does not scale.</p></div><div><h3>What was done</h3><p>Turned images and text into CLIP embeddings and searched them by cosine similarity: image to image, KNN voting and text to image.</p></div><div><h3>Result</h3><p>494 of 500 correct (leave-one-out); precision@5 of 0.978 against 0.096 for random ranking.</p></div></div><h2>Details</h2><ul><li>99.0% zero-shot accuracy from ten text prompts</li><li>Two CLIP models compared on ranking metrics</li><li>Exact in-memory search; the original lab run used Pinecone</li></ul><p><strong>Tools:</strong> Python, PyTorch, Transformers, CLIP</p>
+<p class="note"><strong>Limitations.</strong> A small, easy dataset, so scores sit near the ceiling.</p><figure><img src="../assets/img/vectorview.png" alt="VectorView" loading="lazy"><figcaption>VectorView</figcaption></figure><figure><img src="../assets/img/vectorview-knn.png" alt="KNN accuracy against K" loading="lazy"><figcaption>KNN accuracy against K</figcaption></figure>
+</main>
+<footer><div class="wrap">Open to remote internships in data analysis, data science and AI/ML.
+<a href="https://linkedin.com/in/abdullah-waheed-05a5a1416">LinkedIn</a> · <a href="https://github.com/abdullahwaheed0112">GitHub</a></div></footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
